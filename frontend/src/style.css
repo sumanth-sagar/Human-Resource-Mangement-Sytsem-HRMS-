@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; padding: 20px; }
+input { display:block; margin:6px 0; padding:8px; width:300px; }
+button { margin-left: 6px; }
+.container { max-width: 900px; margin: 0 auto; }
+nav a { text-decoration: none; padding: 6px 10px; border: 1px solid #ddd; border-radius: 6px; }
